@@ -75,7 +75,7 @@ Here’s a preview of the revenue trend chart included in the project:
     Vineet
     Python Developer Intern | Data Science Enthusiast
     📍 Maharaja Suheldev State University
-📧 chaudharyvineet730.com
+📧 chaudharyvineet730gmail.com
 
 📜 License
 This project is open-source and available under the MIT License.
